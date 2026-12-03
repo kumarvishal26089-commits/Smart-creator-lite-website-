@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090d1c">
+  <meta name="description" content="Smart Creator Lite — create designs, generate QR codes, build catalogs and use creator templates from one simple app.">
+  <title>Smart Creator Lite — Create More. Do More.</title>
+  <style>
+    :root{color-scheme:dark;--bg:#090d1c;--panel:#11182b;--muted:#aab4cc;--text:#f7f8ff;--a:#8b7cff;--b:#27d7c4}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#25205a 0,transparent 38%),var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1100px,calc(100% - 40px));margin:auto}
+    header{padding:22px 0;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:18px}.logo{width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,var(--a),var(--b));display:grid;place-items:center;color:#080d1b;font-weight:950;font-size:20px}
+    nav{display:flex;gap:22px;color:var(--muted);font-size:14px}nav a:hover{color:white}
+    .hero{padding:90px 0 82px;display:grid;grid-template-columns:1.2fr .8fr;gap:55px;align-items:center}.eyebrow{display:inline-block;padding:7px 13px;border:1px solid #464078;border-radius:99px;color:#c8c1ff;background:#171638;font-size:13px;font-weight:700}
+    h1{font-size:clamp(42px,6vw,68px);line-height:1.06;letter-spacing:-2.5px;margin:22px 0}.gradient{background:linear-gradient(90deg,#a89cff,#54e4d4);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead{font-size:18px;color:var(--muted);max-width:600px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;justify-content:center;align-items:center;padding:13px 20px;border-radius:13px;font-weight:800;background:linear-gradient(100deg,var(--a),var(--b));color:#07101b}.btn.secondary{background:#171f35;color:#fff;border:1px solid #303b59}
+    .mock{border:1px solid #303b59;border-radius:28px;padding:22px;background:linear-gradient(145deg,#171d37,#101628);box-shadow:0 30px 90px #0008;transform:rotate(2deg)}.mock-top{display:flex;justify-content:space-between;color:#aeb8d2;font-size:12px;margin-bottom:20px}.mock h3{font-size:25px;margin:0 0 5px}.mock p{color:var(--muted);margin:0 0 20px}.tiles{display:grid;grid-template-columns:1fr 1fr;gap:12px}.tile{background:#202a45;border:1px solid #34415f;border-radius:16px;padding:18px;min-height:112px}.tile b{display:block;margin-top:8px}.tile span{font-size:25px}
+    section{padding:65px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 35px}.section-head h2{font-size:34px;letter-spacing:-1px;margin:0 0 8px}.section-head p{color:var(--muted);margin:0}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.card{background:var(--panel);border:1px solid #27324c;border-radius:19px;padding:22px}.card .ico{font-size:27px}.card h3{margin:12px 0 6px}.card p{margin:0;color:var(--muted);font-size:14px}
+    .plans{display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:780px;margin:auto}.plan{background:var(--panel);border:1px solid #303b59;border-radius:20px;padding:25px}.plan.featured{border-color:#8b7cff;background:linear-gradient(145deg,#211d4c,#11182b)}.plan h3{margin:0 0 8px}.plan p,.plan li{color:var(--muted)}.plan ul{padding-left:20px;margin-bottom:0}
+    .download{background:linear-gradient(110deg,#211d4b,#123b43);border:1px solid #494783;border-radius:25px;padding:38px;text-align:center}.download h2{font-size:32px;margin:0 0 8px}.download p{color:#c1c9df;margin:0 auto 22px;max-width:600px}
+    footer{padding:35px 0;border-top:1px solid #222d45;color:var(--muted);font-size:13px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.foot a{color:#d8dcf0}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;padding:60px 0}.mock{max-width:480px;margin:auto}.cards{grid-template-columns:1fr 1fr}nav{gap:12px;font-size:12px}}
+    @media(max-width:520px){.wrap{width:min(100% - 28px,1100px)}header{align-items:flex-start;flex-direction:column}nav{width:100%;overflow:auto;padding-bottom:5px}.hero{padding:48px 0}.lead{font-size:16px}.cards,.plans{grid-template-columns:1fr}.download{padding:28px 18px}section{padding:48px 0}}
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <a class="brand" href="#home"><span class="logo">SC</span><span>Smart Creator Lite</span></a>
+    <nav aria-label="Main navigation"><a href="#features">Features</a><a href="#plans">Plans</a><a href="#download">Download</a><a href="#contact">Contact</a></nav>
+  </header>
+  <main>
+    <div class="wrap hero" id="home">
+      <div>
+        <span class="eyebrow">YOUR CREATIVE TOOLKIT</span>
+        <h1>Create smarter.<br><span class="gradient">Create with ease.</span></h1>
+        <p class="lead">Bring your ideas to life with Smart Creator Lite. Make designs, generate QR codes, create catalogs and explore ready-to-use creator templates — all in one place.</p>
+        <div class="actions"><a class="btn" href="#download">Get the app ↓</a><a class="btn secondary" href="#features">Explore features</a></div>
+      </div>
+      <div class="mock" aria-label="Smart Creator Lite feature preview">
+        <div class="mock-top"><span>SMART CREATOR LITE</span><span>✦ CREATIVE STUDIO</span></div>
+        <h3>What will you create?</h3><p>Your ideas, made simple.</p>
+        <div class="tiles">
+          <div class="tile"><span>🎨</span><b>AI Designs</b></div><div class="tile"><span>▦</span><b>QR Codes</b></div>
+          <div class="tile"><span>▤</span><b>Catalogs</b></div><div class="tile"><span>✧</span><b>Templates</b></div>
+        </div>
+      </div>
+    </div>
+    <section id="features">
+      <div class="wrap"><div class="section-head"><h2>Everything you need to create</h2><p>Useful creative tools in one easy-to-use app.</p></div>
+        <div class="cards">
+          <article class="card"><div class="ico">🎨</div><h3>AI Photo & Design</h3><p>Create eye-catching photos and designs for your ideas and projects.</p></article>
+          <article class="card"><div class="ico">▦</div><h3>QR Code Generator</h3><p>Generate QR codes quickly for sharing useful information.</p></article>
+          <article class="card"><div class="ico">📚</div><h3>Catalog Creation</h3><p>Put your products or work into an organized catalog.</p></article>
+          <article class="card"><div class="ico">✨</div><h3>Creator Templates</h3><p>Get started faster with ready-to-use creative templates.</p></article>
+        </div>
+      </div>
+    </section>
+    <section id="plans">
+      <div class="wrap"><div class="section-head"><h2>Choose how you create</h2><p>Explore Smart Creator Lite and the available plan options in the app.</p></div>
+        <div class="plans">
+          <article class="plan"><h3>Free</h3><p>Get started with Smart Creator Lite and explore its creative tools.</p><ul><li>Access to available creator tools</li><li>Explore templates and create</li></ul></article>
+          <article class="plan featured"><h3>Premium</h3><p>For creators who want to explore premium capabilities.</p><ul><li>Premium options where available in the app</li><li>Check current features and pricing in the app before purchase</li></ul></article>
+        </div>
+      </div>
+    </section>
+    <section id="download"><div class="wrap"><div class="download"><h2>Ready to create?</h2><p>Install Smart Creator Lite on your Android device and start exploring your creative toolkit.</p><a class="btn" href="mailto:kumarvishal26089@gmail.com?subject=Smart%20Creator%20Lite%20APK">Request the APK</a><p style="font-size:12px;margin:14px 0 0">The direct APK download link will be added here when the final file URL is available.</p></div></div></section>
+  </main>
+  <footer id="contact"><div class="wrap foot"><span>© <span id="year"></span> Smart Creator Lite. All rights reserved.</span><span>Contact: <a href="mailto:kumarvishal26089@gmail.com">kumarvishal26089@gmail.com</a></span></div></footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
